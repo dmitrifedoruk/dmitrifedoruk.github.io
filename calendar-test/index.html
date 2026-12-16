@@ -673,6 +673,14 @@
 
 
 
+    screen.orientation.addEventListener("change", (event) => {
+        const type = event.target.type;
+        const angle = event.target.angle;
+        console.log(`ScreenOrientation change: ${type}, ${angle} degrees.`);
+    });
+
+
+
 
     //console.log(`${value[0]} : ${value[1].replace("\n","; ")}`);
 
